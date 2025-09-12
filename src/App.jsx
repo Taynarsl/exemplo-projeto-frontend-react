@@ -3,7 +3,7 @@ import Cadastro from './Cadastro';
 function App(){
   return (
     <div>
-      <h1>Formulário de cadastro</h1>
+      <h1>Formulário de cadastro com React</h1>
       <Cadastro />
     </div>
   );
