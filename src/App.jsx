@@ -1,4 +1,4 @@
-import Cadastro from './Cadastro';
+import Cadastro from './components/Cadastro';
 
 function App(){
   return (
